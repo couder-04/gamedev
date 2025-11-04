@@ -1,0 +1,6 @@
+pybind11
+numpy
+scikit-learn
+flask
+fastapi
+uvicorn
