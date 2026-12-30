@@ -15,12 +15,6 @@ find_package(pybind11 REQUIRED)
 include_directories(
     ${Python3_INCLUDE_DIRS}
     ${pybind11_INCLUDE_DIRS}
-    /opt/homebrew/opt/python@3.13/Frameworks/Python.framework/Versions/3.13/include/python3.13
-    /Users/par_04/code_playground/.venv/lib/python3.13/site-packages/pybind11/include
-)
-
-link_directories(
-    /opt/homebrew/opt/python@3.13/Frameworks/Python.framework/Versions/3.13/lib/python3.13/config-3.13-darwin
 )
 
 # --- Game executable ---
@@ -35,8 +29,3 @@ target_link_libraries(TD PRIVATE ${SDL2_LIBRARIES})
 # --- Python bridge module ---
 pybind11_add_module(python_bridge src/python_bridge.cpp)
 
-target_link_libraries(python_bridge
-    PRIVATE
-        ${Python3_LIBRARIES}
-        "-framework CoreFoundation"
-)
