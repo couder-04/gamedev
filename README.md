@@ -1,3 +1,5 @@
+<p align="center"><img src=".github/banner.svg" width="100%" alt="Tower Defense: An early prototype in C++ and SDL2" /></p>
+
 # Tower defense in C++ (CS1101)
 
 The start of a tower defense game in C++17 with SDL2, written for the CS1101 course.
